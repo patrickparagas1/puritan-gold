@@ -40757,5 +40757,91 @@
       "Jeremiah Burroughs"
     ],
     "topic": null
+  },
+  {
+    "id": 8260,
+    "title": "Daily Meditation from John Flavel",
+    "section": "study",
+    "date": "2026-12-02",
+    "heartbeat": true,
+    "file": "audio/ep8260.mp3",
+    "audio": "audio/ep8260.mp3",
+    "duration": "3:52",
+    "durationSecs": 233,
+    "fileSize": 1862828,
+    "tags": [
+      "Study",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8261,
+    "title": "Daily Meditation from John Owen",
+    "section": "family",
+    "date": "2026-12-02",
+    "heartbeat": true,
+    "file": "audio/family_8261.mp3",
+    "audio": "audio/family_8261.mp3",
+    "duration": "3:25",
+    "durationSecs": 205,
+    "fileSize": 1642796,
+    "tags": [
+      "Family",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8262,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "school",
+    "date": "2026-12-02",
+    "heartbeat": true,
+    "file": "audio/school_8262.mp3",
+    "audio": "audio/school_8262.mp3",
+    "duration": "3:45",
+    "durationSecs": 225,
+    "fileSize": 1803308,
+    "tags": [
+      "School",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8263,
+    "title": "Daily Meditation from John Owen",
+    "section": "together",
+    "date": "2026-12-02",
+    "heartbeat": true,
+    "file": "audio/together_8263.mp3",
+    "audio": "audio/together_8263.mp3",
+    "duration": "3:35",
+    "durationSecs": 216,
+    "fileSize": 1726124,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8264,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "personal",
+    "date": "2026-12-02",
+    "heartbeat": true,
+    "file": "audio/ep8264.mp3",
+    "audio": "audio/ep8264.mp3",
+    "duration": "3:40",
+    "durationSecs": 220,
+    "fileSize": 1763756,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Arthur Pink"
+    ],
+    "topic": null
   }
 ]
