@@ -40843,5 +40843,91 @@
       "Arthur Pink"
     ],
     "topic": null
+  },
+  {
+    "id": 8265,
+    "title": "Daily Meditation from Thomas Watson",
+    "section": "study",
+    "date": "2026-12-04",
+    "heartbeat": true,
+    "file": "audio/ep8265.mp3",
+    "audio": "audio/ep8265.mp3",
+    "duration": "3:55",
+    "durationSecs": 236,
+    "fileSize": 1888556,
+    "tags": [
+      "Study",
+      "Daily",
+      "Thomas Watson"
+    ]
+  },
+  {
+    "id": 8266,
+    "title": "Daily Meditation from C.H. Spurgeon",
+    "section": "family",
+    "date": "2026-12-04",
+    "heartbeat": true,
+    "file": "audio/family_8266.mp3",
+    "audio": "audio/family_8266.mp3",
+    "duration": "3:31",
+    "durationSecs": 212,
+    "fileSize": 1695596,
+    "tags": [
+      "Family",
+      "Daily",
+      "C.H. Spurgeon"
+    ]
+  },
+  {
+    "id": 8267,
+    "title": "Daily Meditation from John Flavel",
+    "section": "school",
+    "date": "2026-12-04",
+    "heartbeat": true,
+    "file": "audio/school_8267.mp3",
+    "audio": "audio/school_8267.mp3",
+    "duration": "2:52",
+    "durationSecs": 173,
+    "fileSize": 1383788,
+    "tags": [
+      "School",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8268,
+    "title": "Daily Meditation from John Flavel",
+    "section": "together",
+    "date": "2026-12-04",
+    "heartbeat": true,
+    "file": "audio/together_8268.mp3",
+    "audio": "audio/together_8268.mp3",
+    "duration": "2:52",
+    "durationSecs": 173,
+    "fileSize": 1383020,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8269,
+    "title": "Daily Meditation from Jeremiah Burroughs",
+    "section": "personal",
+    "date": "2026-12-04",
+    "heartbeat": true,
+    "file": "audio/ep8269.mp3",
+    "audio": "audio/ep8269.mp3",
+    "duration": "3:18",
+    "durationSecs": 198,
+    "fileSize": 1588268,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Jeremiah Burroughs"
+    ],
+    "topic": null
   }
 ]
