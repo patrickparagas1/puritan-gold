@@ -41187,5 +41187,91 @@
       "Thomas Goodwin"
     ],
     "topic": null
+  },
+  {
+    "id": 8285,
+    "title": "Daily Meditation from John Owen",
+    "section": "study",
+    "date": "2026-12-08",
+    "heartbeat": true,
+    "file": "audio/ep8285.mp3",
+    "audio": "audio/ep8285.mp3",
+    "duration": "3:24",
+    "durationSecs": 205,
+    "fileSize": 1640300,
+    "tags": [
+      "Study",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8286,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "family",
+    "date": "2026-12-08",
+    "heartbeat": true,
+    "file": "audio/family_8286.mp3",
+    "audio": "audio/family_8286.mp3",
+    "duration": "3:34",
+    "durationSecs": 215,
+    "fileSize": 1717292,
+    "tags": [
+      "Family",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8287,
+    "title": "Daily Meditation from John Flavel",
+    "section": "school",
+    "date": "2026-12-08",
+    "heartbeat": true,
+    "file": "audio/school_8287.mp3",
+    "audio": "audio/school_8287.mp3",
+    "duration": "3:54",
+    "durationSecs": 234,
+    "fileSize": 1873196,
+    "tags": [
+      "School",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8288,
+    "title": "Daily Meditation from John Owen",
+    "section": "together",
+    "date": "2026-12-08",
+    "heartbeat": true,
+    "file": "audio/together_8288.mp3",
+    "audio": "audio/together_8288.mp3",
+    "duration": "3:34",
+    "durationSecs": 215,
+    "fileSize": 1719980,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8289,
+    "title": "Daily Meditation from John Bunyan",
+    "section": "personal",
+    "date": "2026-12-08",
+    "heartbeat": true,
+    "file": "audio/ep8289.mp3",
+    "audio": "audio/ep8289.mp3",
+    "duration": "4:02",
+    "durationSecs": 242,
+    "fileSize": 1938092,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Bunyan"
+    ],
+    "topic": null
   }
 ]
