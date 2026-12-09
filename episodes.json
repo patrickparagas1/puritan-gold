@@ -41273,5 +41273,91 @@
       "John Bunyan"
     ],
     "topic": null
+  },
+  {
+    "id": 8290,
+    "title": "Daily Meditation from Thomas Boston",
+    "section": "study",
+    "date": "2026-12-09",
+    "heartbeat": true,
+    "file": "audio/ep8290.mp3",
+    "audio": "audio/ep8290.mp3",
+    "duration": "3:20",
+    "durationSecs": 201,
+    "fileSize": 1604972,
+    "tags": [
+      "Study",
+      "Daily",
+      "Thomas Boston"
+    ]
+  },
+  {
+    "id": 8291,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "family",
+    "date": "2026-12-09",
+    "heartbeat": true,
+    "file": "audio/family_8291.mp3",
+    "audio": "audio/family_8291.mp3",
+    "duration": "3:32",
+    "durationSecs": 212,
+    "fileSize": 1699052,
+    "tags": [
+      "Family",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8292,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "school",
+    "date": "2026-12-09",
+    "heartbeat": true,
+    "file": "audio/school_8292.mp3",
+    "audio": "audio/school_8292.mp3",
+    "duration": "3:41",
+    "durationSecs": 222,
+    "fileSize": 1775084,
+    "tags": [
+      "School",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8293,
+    "title": "Daily Meditation from C.H. Spurgeon",
+    "section": "together",
+    "date": "2026-12-09",
+    "heartbeat": true,
+    "file": "audio/together_8293.mp3",
+    "audio": "audio/together_8293.mp3",
+    "duration": "3:22",
+    "durationSecs": 203,
+    "fileSize": 1620908,
+    "tags": [
+      "Together",
+      "Daily",
+      "C.H. Spurgeon"
+    ]
+  },
+  {
+    "id": 8294,
+    "title": "Daily Meditation from Jeremiah Burroughs",
+    "section": "personal",
+    "date": "2026-12-09",
+    "heartbeat": true,
+    "file": "audio/ep8294.mp3",
+    "audio": "audio/ep8294.mp3",
+    "duration": "3:27",
+    "durationSecs": 208,
+    "fileSize": 1664300,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Jeremiah Burroughs"
+    ],
+    "topic": null
   }
 ]
