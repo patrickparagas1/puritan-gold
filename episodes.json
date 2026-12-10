@@ -41359,5 +41359,91 @@
       "Jeremiah Burroughs"
     ],
     "topic": null
+  },
+  {
+    "id": 8295,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "study",
+    "date": "2026-12-10",
+    "heartbeat": true,
+    "file": "audio/ep8295.mp3",
+    "audio": "audio/ep8295.mp3",
+    "duration": "3:38",
+    "durationSecs": 218,
+    "fileSize": 1744940,
+    "tags": [
+      "Study",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8296,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "family",
+    "date": "2026-12-10",
+    "heartbeat": true,
+    "file": "audio/family_8296.mp3",
+    "audio": "audio/family_8296.mp3",
+    "duration": "4:13",
+    "durationSecs": 253,
+    "fileSize": 2024684,
+    "tags": [
+      "Family",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8297,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "school",
+    "date": "2026-12-10",
+    "heartbeat": true,
+    "file": "audio/school_8297.mp3",
+    "audio": "audio/school_8297.mp3",
+    "duration": "3:38",
+    "durationSecs": 219,
+    "fileSize": 1750892,
+    "tags": [
+      "School",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8298,
+    "title": "Daily Meditation from C.H. Spurgeon",
+    "section": "together",
+    "date": "2026-12-10",
+    "heartbeat": true,
+    "file": "audio/together_8298.mp3",
+    "audio": "audio/together_8298.mp3",
+    "duration": "3:41",
+    "durationSecs": 222,
+    "fileSize": 1772780,
+    "tags": [
+      "Together",
+      "Daily",
+      "C.H. Spurgeon"
+    ]
+  },
+  {
+    "id": 8299,
+    "title": "Daily Meditation from Thomas Goodwin",
+    "section": "personal",
+    "date": "2026-12-10",
+    "heartbeat": true,
+    "file": "audio/ep8299.mp3",
+    "audio": "audio/ep8299.mp3",
+    "duration": "3:23",
+    "durationSecs": 203,
+    "fileSize": 1626860,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Thomas Goodwin"
+    ],
+    "topic": null
   }
 ]
