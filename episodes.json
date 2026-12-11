@@ -41445,5 +41445,91 @@
       "Thomas Goodwin"
     ],
     "topic": null
+  },
+  {
+    "id": 8300,
+    "title": "Daily Meditation from John Owen",
+    "section": "study",
+    "date": "2026-12-11",
+    "heartbeat": true,
+    "file": "audio/ep8300.mp3",
+    "audio": "audio/ep8300.mp3",
+    "duration": "2:25",
+    "durationSecs": 146,
+    "fileSize": 1165292,
+    "tags": [
+      "Study",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8301,
+    "title": "Daily Meditation from Thomas Boston",
+    "section": "family",
+    "date": "2026-12-11",
+    "heartbeat": true,
+    "file": "audio/family_8301.mp3",
+    "audio": "audio/family_8301.mp3",
+    "duration": "3:34",
+    "durationSecs": 214,
+    "fileSize": 1713260,
+    "tags": [
+      "Family",
+      "Daily",
+      "Thomas Boston"
+    ]
+  },
+  {
+    "id": 8302,
+    "title": "Daily Meditation from John Flavel",
+    "section": "school",
+    "date": "2026-12-11",
+    "heartbeat": true,
+    "file": "audio/school_8302.mp3",
+    "audio": "audio/school_8302.mp3",
+    "duration": "3:39",
+    "durationSecs": 219,
+    "fileSize": 1754156,
+    "tags": [
+      "School",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8303,
+    "title": "Daily Meditation from Thomas Watson",
+    "section": "together",
+    "date": "2026-12-11",
+    "heartbeat": true,
+    "file": "audio/together_8303.mp3",
+    "audio": "audio/together_8303.mp3",
+    "duration": "4:01",
+    "durationSecs": 242,
+    "fileSize": 1935020,
+    "tags": [
+      "Together",
+      "Daily",
+      "Thomas Watson"
+    ]
+  },
+  {
+    "id": 8304,
+    "title": "Daily Meditation from John Calvin",
+    "section": "personal",
+    "date": "2026-12-11",
+    "heartbeat": true,
+    "file": "audio/ep8304.mp3",
+    "audio": "audio/ep8304.mp3",
+    "duration": "4:06",
+    "durationSecs": 247,
+    "fileSize": 1974380,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Calvin"
+    ],
+    "topic": null
   }
 ]
