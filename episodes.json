@@ -41531,5 +41531,91 @@
       "John Calvin"
     ],
     "topic": null
+  },
+  {
+    "id": 8305,
+    "title": "Daily Meditation from John Calvin",
+    "section": "study",
+    "date": "2026-12-12",
+    "heartbeat": true,
+    "file": "audio/ep8305.mp3",
+    "audio": "audio/ep8305.mp3",
+    "duration": "3:33",
+    "durationSecs": 213,
+    "fileSize": 1706924,
+    "tags": [
+      "Study",
+      "Daily",
+      "John Calvin"
+    ]
+  },
+  {
+    "id": 8306,
+    "title": "Daily Meditation from Thomas Watson",
+    "section": "family",
+    "date": "2026-12-12",
+    "heartbeat": true,
+    "file": "audio/family_8306.mp3",
+    "audio": "audio/family_8306.mp3",
+    "duration": "3:36",
+    "durationSecs": 216,
+    "fileSize": 1730540,
+    "tags": [
+      "Family",
+      "Daily",
+      "Thomas Watson"
+    ]
+  },
+  {
+    "id": 8307,
+    "title": "Daily Meditation from C.H. Spurgeon",
+    "section": "school",
+    "date": "2026-12-12",
+    "heartbeat": true,
+    "file": "audio/school_8307.mp3",
+    "audio": "audio/school_8307.mp3",
+    "duration": "3:20",
+    "durationSecs": 201,
+    "fileSize": 1605356,
+    "tags": [
+      "School",
+      "Daily",
+      "C.H. Spurgeon"
+    ]
+  },
+  {
+    "id": 8308,
+    "title": "Daily Meditation from John Calvin",
+    "section": "together",
+    "date": "2026-12-12",
+    "heartbeat": true,
+    "file": "audio/together_8308.mp3",
+    "audio": "audio/together_8308.mp3",
+    "duration": "3:30",
+    "durationSecs": 210,
+    "fileSize": 1683116,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Calvin"
+    ]
+  },
+  {
+    "id": 8309,
+    "title": "Daily Meditation from John Calvin",
+    "section": "personal",
+    "date": "2026-12-12",
+    "heartbeat": true,
+    "file": "audio/ep8309.mp3",
+    "audio": "audio/ep8309.mp3",
+    "duration": "3:40",
+    "durationSecs": 220,
+    "fileSize": 1761068,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Calvin"
+    ],
+    "topic": null
   }
 ]
