@@ -41703,5 +41703,91 @@
       "Thomas Watson"
     ],
     "topic": null
+  },
+  {
+    "id": 8315,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "study",
+    "date": "2026-12-14",
+    "heartbeat": true,
+    "file": "audio/ep8315.mp3",
+    "audio": "audio/ep8315.mp3",
+    "duration": "3:53",
+    "durationSecs": 234,
+    "fileSize": 1870124,
+    "tags": [
+      "Study",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8316,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "family",
+    "date": "2026-12-14",
+    "heartbeat": true,
+    "file": "audio/family_8316.mp3",
+    "audio": "audio/family_8316.mp3",
+    "duration": "3:42",
+    "durationSecs": 222,
+    "fileSize": 1777196,
+    "tags": [
+      "Family",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8317,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "school",
+    "date": "2026-12-14",
+    "heartbeat": true,
+    "file": "audio/school_8317.mp3",
+    "audio": "audio/school_8317.mp3",
+    "duration": "3:57",
+    "durationSecs": 238,
+    "fileSize": 1901036,
+    "tags": [
+      "School",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8318,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "together",
+    "date": "2026-12-14",
+    "heartbeat": true,
+    "file": "audio/together_8318.mp3",
+    "audio": "audio/together_8318.mp3",
+    "duration": "3:33",
+    "durationSecs": 214,
+    "fileSize": 1709036,
+    "tags": [
+      "Together",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8319,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "personal",
+    "date": "2026-12-14",
+    "heartbeat": true,
+    "file": "audio/ep8319.mp3",
+    "audio": "audio/ep8319.mp3",
+    "duration": "3:43",
+    "durationSecs": 224,
+    "fileSize": 1791980,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Arthur Pink"
+    ],
+    "topic": null
   }
 ]
