@@ -41875,5 +41875,91 @@
       "Thomas Watson"
     ],
     "topic": null
+  },
+  {
+    "id": 8325,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "study",
+    "date": "2026-12-16",
+    "heartbeat": true,
+    "file": "audio/ep8325.mp3",
+    "audio": "audio/ep8325.mp3",
+    "duration": "3:39",
+    "durationSecs": 220,
+    "fileSize": 1759532,
+    "tags": [
+      "Study",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8326,
+    "title": "Daily Meditation from John Bunyan",
+    "section": "family",
+    "date": "2026-12-16",
+    "heartbeat": true,
+    "file": "audio/family_8326.mp3",
+    "audio": "audio/family_8326.mp3",
+    "duration": "3:37",
+    "durationSecs": 217,
+    "fileSize": 1738796,
+    "tags": [
+      "Family",
+      "Daily",
+      "John Bunyan"
+    ]
+  },
+  {
+    "id": 8327,
+    "title": "Daily Meditation from Thomas Brooks",
+    "section": "school",
+    "date": "2026-12-16",
+    "heartbeat": true,
+    "file": "audio/school_8327.mp3",
+    "audio": "audio/school_8327.mp3",
+    "duration": "3:30",
+    "durationSecs": 211,
+    "fileSize": 1685228,
+    "tags": [
+      "School",
+      "Daily",
+      "Thomas Brooks"
+    ]
+  },
+  {
+    "id": 8328,
+    "title": "Daily Meditation from Thomas Watson",
+    "section": "together",
+    "date": "2026-12-16",
+    "heartbeat": true,
+    "file": "audio/together_8328.mp3",
+    "audio": "audio/together_8328.mp3",
+    "duration": "3:49",
+    "durationSecs": 230,
+    "fileSize": 1839212,
+    "tags": [
+      "Together",
+      "Daily",
+      "Thomas Watson"
+    ]
+  },
+  {
+    "id": 8329,
+    "title": "Daily Meditation from John Flavel",
+    "section": "personal",
+    "date": "2026-12-16",
+    "heartbeat": true,
+    "file": "audio/ep8329.mp3",
+    "audio": "audio/ep8329.mp3",
+    "duration": "3:43",
+    "durationSecs": 224,
+    "fileSize": 1789868,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Flavel"
+    ],
+    "topic": null
   }
 ]
