@@ -41961,5 +41961,91 @@
       "John Flavel"
     ],
     "topic": null
+  },
+  {
+    "id": 8330,
+    "title": "Daily Meditation from C.H. Spurgeon",
+    "section": "study",
+    "date": "2026-12-17",
+    "heartbeat": true,
+    "file": "audio/ep8330.mp3",
+    "audio": "audio/ep8330.mp3",
+    "duration": "3:27",
+    "durationSecs": 208,
+    "fileSize": 1664492,
+    "tags": [
+      "Study",
+      "Daily",
+      "C.H. Spurgeon"
+    ]
+  },
+  {
+    "id": 8331,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "family",
+    "date": "2026-12-17",
+    "heartbeat": true,
+    "file": "audio/family_8331.mp3",
+    "audio": "audio/family_8331.mp3",
+    "duration": "3:33",
+    "durationSecs": 213,
+    "fileSize": 1705772,
+    "tags": [
+      "Family",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8332,
+    "title": "Daily Meditation from Thomas Brooks",
+    "section": "school",
+    "date": "2026-12-17",
+    "heartbeat": true,
+    "file": "audio/school_8332.mp3",
+    "audio": "audio/school_8332.mp3",
+    "duration": "3:38",
+    "durationSecs": 219,
+    "fileSize": 1751276,
+    "tags": [
+      "School",
+      "Daily",
+      "Thomas Brooks"
+    ]
+  },
+  {
+    "id": 8333,
+    "title": "Daily Meditation from John Flavel",
+    "section": "together",
+    "date": "2026-12-17",
+    "heartbeat": true,
+    "file": "audio/together_8333.mp3",
+    "audio": "audio/together_8333.mp3",
+    "duration": "3:31",
+    "durationSecs": 212,
+    "fileSize": 1695212,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8334,
+    "title": "Daily Meditation from John Flavel",
+    "section": "personal",
+    "date": "2026-12-17",
+    "heartbeat": true,
+    "file": "audio/ep8334.mp3",
+    "audio": "audio/ep8334.mp3",
+    "duration": "3:33",
+    "durationSecs": 213,
+    "fileSize": 1707884,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Flavel"
+    ],
+    "topic": null
   }
 ]
