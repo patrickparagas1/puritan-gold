@@ -42219,5 +42219,91 @@
       "Thomas Goodwin"
     ],
     "topic": null
+  },
+  {
+    "id": 8345,
+    "title": "Daily Meditation from Richard Sibbes",
+    "section": "study",
+    "date": "2026-12-20",
+    "heartbeat": true,
+    "file": "audio/ep8345.mp3",
+    "audio": "audio/ep8345.mp3",
+    "duration": "3:25",
+    "durationSecs": 205,
+    "fileSize": 1643948,
+    "tags": [
+      "Study",
+      "Daily",
+      "Richard Sibbes"
+    ]
+  },
+  {
+    "id": 8346,
+    "title": "Daily Meditation from Richard Sibbes",
+    "section": "family",
+    "date": "2026-12-20",
+    "heartbeat": true,
+    "file": "audio/family_8346.mp3",
+    "audio": "audio/family_8346.mp3",
+    "duration": "3:31",
+    "durationSecs": 212,
+    "fileSize": 1696364,
+    "tags": [
+      "Family",
+      "Daily",
+      "Richard Sibbes"
+    ]
+  },
+  {
+    "id": 8347,
+    "title": "Daily Meditation from Thomas Boston",
+    "section": "school",
+    "date": "2026-12-20",
+    "heartbeat": true,
+    "file": "audio/school_8347.mp3",
+    "audio": "audio/school_8347.mp3",
+    "duration": "3:44",
+    "durationSecs": 225,
+    "fileSize": 1796780,
+    "tags": [
+      "School",
+      "Daily",
+      "Thomas Boston"
+    ]
+  },
+  {
+    "id": 8348,
+    "title": "Daily Meditation from John Owen",
+    "section": "together",
+    "date": "2026-12-20",
+    "heartbeat": true,
+    "file": "audio/together_8348.mp3",
+    "audio": "audio/together_8348.mp3",
+    "duration": "3:34",
+    "durationSecs": 215,
+    "fileSize": 1719788,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8349,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "personal",
+    "date": "2026-12-20",
+    "heartbeat": true,
+    "file": "audio/ep8349.mp3",
+    "audio": "audio/ep8349.mp3",
+    "duration": "3:41",
+    "durationSecs": 222,
+    "fileSize": 1776428,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Arthur Pink"
+    ],
+    "topic": null
   }
 ]
