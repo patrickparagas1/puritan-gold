@@ -42305,5 +42305,91 @@
       "Arthur Pink"
     ],
     "topic": null
+  },
+  {
+    "id": 8350,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "study",
+    "date": "2026-12-21",
+    "heartbeat": true,
+    "file": "audio/ep8350.mp3",
+    "audio": "audio/ep8350.mp3",
+    "duration": "3:38",
+    "durationSecs": 218,
+    "fileSize": 1746668,
+    "tags": [
+      "Study",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8351,
+    "title": "Daily Meditation from Richard Baxter",
+    "section": "family",
+    "date": "2026-12-21",
+    "heartbeat": true,
+    "file": "audio/family_8351.mp3",
+    "audio": "audio/family_8351.mp3",
+    "duration": "3:15",
+    "durationSecs": 196,
+    "fileSize": 1565804,
+    "tags": [
+      "Family",
+      "Daily",
+      "Richard Baxter"
+    ]
+  },
+  {
+    "id": 8352,
+    "title": "Daily Meditation from Jeremiah Burroughs",
+    "section": "school",
+    "date": "2026-12-21",
+    "heartbeat": true,
+    "file": "audio/school_8352.mp3",
+    "audio": "audio/school_8352.mp3",
+    "duration": "3:16",
+    "durationSecs": 196,
+    "fileSize": 1571948,
+    "tags": [
+      "School",
+      "Daily",
+      "Jeremiah Burroughs"
+    ]
+  },
+  {
+    "id": 8353,
+    "title": "Daily Meditation from John Bunyan",
+    "section": "together",
+    "date": "2026-12-21",
+    "heartbeat": true,
+    "file": "audio/together_8353.mp3",
+    "audio": "audio/together_8353.mp3",
+    "duration": "3:53",
+    "durationSecs": 233,
+    "fileSize": 1865324,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Bunyan"
+    ]
+  },
+  {
+    "id": 8354,
+    "title": "Daily Meditation from John Flavel",
+    "section": "personal",
+    "date": "2026-12-21",
+    "heartbeat": true,
+    "file": "audio/ep8354.mp3",
+    "audio": "audio/ep8354.mp3",
+    "duration": "3:22",
+    "durationSecs": 203,
+    "fileSize": 1623980,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Flavel"
+    ],
+    "topic": null
   }
 ]
