@@ -42477,5 +42477,91 @@
       "Jeremiah Burroughs"
     ],
     "topic": null
+  },
+  {
+    "id": 8360,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "study",
+    "date": "2026-12-23",
+    "heartbeat": true,
+    "file": "audio/ep8360.mp3",
+    "audio": "audio/ep8360.mp3",
+    "duration": "3:24",
+    "durationSecs": 205,
+    "fileSize": 1636844,
+    "tags": [
+      "Study",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8361,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "family",
+    "date": "2026-12-23",
+    "heartbeat": true,
+    "file": "audio/family_8361.mp3",
+    "audio": "audio/family_8361.mp3",
+    "duration": "3:31",
+    "durationSecs": 211,
+    "fileSize": 1692524,
+    "tags": [
+      "Family",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8362,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "school",
+    "date": "2026-12-23",
+    "heartbeat": true,
+    "file": "audio/school_8362.mp3",
+    "audio": "audio/school_8362.mp3",
+    "duration": "3:43",
+    "durationSecs": 224,
+    "fileSize": 1791212,
+    "tags": [
+      "School",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8363,
+    "title": "Daily Meditation from Thomas Boston",
+    "section": "together",
+    "date": "2026-12-23",
+    "heartbeat": true,
+    "file": "audio/together_8363.mp3",
+    "audio": "audio/together_8363.mp3",
+    "duration": "3:45",
+    "durationSecs": 225,
+    "fileSize": 1801580,
+    "tags": [
+      "Together",
+      "Daily",
+      "Thomas Boston"
+    ]
+  },
+  {
+    "id": 8364,
+    "title": "Daily Meditation from John Flavel",
+    "section": "personal",
+    "date": "2026-12-23",
+    "heartbeat": true,
+    "file": "audio/ep8364.mp3",
+    "audio": "audio/ep8364.mp3",
+    "duration": "3:35",
+    "durationSecs": 215,
+    "fileSize": 1724204,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Flavel"
+    ],
+    "topic": null
   }
 ]
