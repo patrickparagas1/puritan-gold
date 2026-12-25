@@ -42649,5 +42649,91 @@
       "Thomas Brooks"
     ],
     "topic": null
+  },
+  {
+    "id": 8370,
+    "title": "Daily Meditation from Jeremiah Burroughs",
+    "section": "study",
+    "date": "2026-12-25",
+    "heartbeat": true,
+    "file": "audio/ep8370.mp3",
+    "audio": "audio/ep8370.mp3",
+    "duration": "3:07",
+    "durationSecs": 187,
+    "fileSize": 1498028,
+    "tags": [
+      "Study",
+      "Daily",
+      "Jeremiah Burroughs"
+    ]
+  },
+  {
+    "id": 8371,
+    "title": "Daily Meditation from John Flavel",
+    "section": "family",
+    "date": "2026-12-25",
+    "heartbeat": true,
+    "file": "audio/family_8371.mp3",
+    "audio": "audio/family_8371.mp3",
+    "duration": "3:25",
+    "durationSecs": 206,
+    "fileSize": 1646444,
+    "tags": [
+      "Family",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8372,
+    "title": "Daily Meditation from C.H. Spurgeon",
+    "section": "school",
+    "date": "2026-12-25",
+    "heartbeat": true,
+    "file": "audio/school_8372.mp3",
+    "audio": "audio/school_8372.mp3",
+    "duration": "3:17",
+    "durationSecs": 198,
+    "fileSize": 1581740,
+    "tags": [
+      "School",
+      "Daily",
+      "C.H. Spurgeon"
+    ]
+  },
+  {
+    "id": 8373,
+    "title": "Daily Meditation from Richard Baxter",
+    "section": "together",
+    "date": "2026-12-25",
+    "heartbeat": true,
+    "file": "audio/together_8373.mp3",
+    "audio": "audio/together_8373.mp3",
+    "duration": "3:13",
+    "durationSecs": 194,
+    "fileSize": 1549676,
+    "tags": [
+      "Together",
+      "Daily",
+      "Richard Baxter"
+    ]
+  },
+  {
+    "id": 8374,
+    "title": "Daily Meditation from John Owen",
+    "section": "personal",
+    "date": "2026-12-25",
+    "heartbeat": true,
+    "file": "audio/ep8374.mp3",
+    "audio": "audio/ep8374.mp3",
+    "duration": "3:25",
+    "durationSecs": 206,
+    "fileSize": 1647404,
+    "tags": [
+      "Growth",
+      "Daily",
+      "John Owen"
+    ],
+    "topic": null
   }
 ]
