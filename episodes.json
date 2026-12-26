@@ -42735,5 +42735,91 @@
       "John Owen"
     ],
     "topic": null
+  },
+  {
+    "id": 8375,
+    "title": "Daily Meditation from John Calvin",
+    "section": "study",
+    "date": "2026-12-26",
+    "heartbeat": true,
+    "file": "audio/ep8375.mp3",
+    "audio": "audio/ep8375.mp3",
+    "duration": "3:38",
+    "durationSecs": 219,
+    "fileSize": 1749740,
+    "tags": [
+      "Study",
+      "Daily",
+      "John Calvin"
+    ]
+  },
+  {
+    "id": 8376,
+    "title": "Daily Meditation from John Bunyan",
+    "section": "family",
+    "date": "2026-12-26",
+    "heartbeat": true,
+    "file": "audio/family_8376.mp3",
+    "audio": "audio/family_8376.mp3",
+    "duration": "3:17",
+    "durationSecs": 198,
+    "fileSize": 1583852,
+    "tags": [
+      "Family",
+      "Daily",
+      "John Bunyan"
+    ]
+  },
+  {
+    "id": 8377,
+    "title": "Daily Meditation from Richard Sibbes",
+    "section": "school",
+    "date": "2026-12-26",
+    "heartbeat": true,
+    "file": "audio/school_8377.mp3",
+    "audio": "audio/school_8377.mp3",
+    "duration": "3:30",
+    "durationSecs": 210,
+    "fileSize": 1681580,
+    "tags": [
+      "School",
+      "Daily",
+      "Richard Sibbes"
+    ]
+  },
+  {
+    "id": 8378,
+    "title": "Daily Meditation from Jeremiah Burroughs",
+    "section": "together",
+    "date": "2026-12-26",
+    "heartbeat": true,
+    "file": "audio/together_8378.mp3",
+    "audio": "audio/together_8378.mp3",
+    "duration": "3:28",
+    "durationSecs": 208,
+    "fileSize": 1666796,
+    "tags": [
+      "Together",
+      "Daily",
+      "Jeremiah Burroughs"
+    ]
+  },
+  {
+    "id": 8379,
+    "title": "Daily Meditation from Thomas Brooks",
+    "section": "personal",
+    "date": "2026-12-26",
+    "heartbeat": true,
+    "file": "audio/ep8379.mp3",
+    "audio": "audio/ep8379.mp3",
+    "duration": "3:53",
+    "durationSecs": 233,
+    "fileSize": 1868396,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Thomas Brooks"
+    ],
+    "topic": null
   }
 ]
