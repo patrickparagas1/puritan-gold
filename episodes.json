@@ -42907,5 +42907,91 @@
       "John Calvin"
     ],
     "topic": null
+  },
+  {
+    "id": 8385,
+    "title": "Daily Meditation from John Owen",
+    "section": "study",
+    "date": "2026-12-28",
+    "heartbeat": true,
+    "file": "audio/ep8385.mp3",
+    "audio": "audio/ep8385.mp3",
+    "duration": "3:31",
+    "durationSecs": 212,
+    "fileSize": 1696364,
+    "tags": [
+      "Study",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8386,
+    "title": "Daily Meditation from Thomas Boston",
+    "section": "family",
+    "date": "2026-12-28",
+    "heartbeat": true,
+    "file": "audio/family_8386.mp3",
+    "audio": "audio/family_8386.mp3",
+    "duration": "3:35",
+    "durationSecs": 215,
+    "fileSize": 1723628,
+    "tags": [
+      "Family",
+      "Daily",
+      "Thomas Boston"
+    ]
+  },
+  {
+    "id": 8387,
+    "title": "Daily Meditation from John Owen",
+    "section": "school",
+    "date": "2026-12-28",
+    "heartbeat": true,
+    "file": "audio/school_8387.mp3",
+    "audio": "audio/school_8387.mp3",
+    "duration": "3:39",
+    "durationSecs": 220,
+    "fileSize": 1759148,
+    "tags": [
+      "School",
+      "Daily",
+      "John Owen"
+    ]
+  },
+  {
+    "id": 8388,
+    "title": "Daily Meditation from John Flavel",
+    "section": "together",
+    "date": "2026-12-28",
+    "heartbeat": true,
+    "file": "audio/together_8388.mp3",
+    "audio": "audio/together_8388.mp3",
+    "duration": "3:32",
+    "durationSecs": 212,
+    "fileSize": 1698284,
+    "tags": [
+      "Together",
+      "Daily",
+      "John Flavel"
+    ]
+  },
+  {
+    "id": 8389,
+    "title": "Daily Meditation from Jeremiah Burroughs",
+    "section": "personal",
+    "date": "2026-12-28",
+    "heartbeat": true,
+    "file": "audio/ep8389.mp3",
+    "audio": "audio/ep8389.mp3",
+    "duration": "3:29",
+    "durationSecs": 210,
+    "fileSize": 1676972,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Jeremiah Burroughs"
+    ],
+    "topic": null
   }
 ]
