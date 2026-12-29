@@ -42993,5 +42993,91 @@
       "Jeremiah Burroughs"
     ],
     "topic": null
+  },
+  {
+    "id": 8390,
+    "title": "Daily Meditation from Arthur Pink",
+    "section": "study",
+    "date": "2026-12-29",
+    "heartbeat": true,
+    "file": "audio/ep8390.mp3",
+    "audio": "audio/ep8390.mp3",
+    "duration": "3:49",
+    "durationSecs": 230,
+    "fileSize": 1839404,
+    "tags": [
+      "Study",
+      "Daily",
+      "Arthur Pink"
+    ]
+  },
+  {
+    "id": 8391,
+    "title": "Daily Meditation from John Calvin",
+    "section": "family",
+    "date": "2026-12-29",
+    "heartbeat": true,
+    "file": "audio/family_8391.mp3",
+    "audio": "audio/family_8391.mp3",
+    "duration": "3:34",
+    "durationSecs": 214,
+    "fileSize": 1714604,
+    "tags": [
+      "Family",
+      "Daily",
+      "John Calvin"
+    ]
+  },
+  {
+    "id": 8392,
+    "title": "Daily Meditation from Jonathan Edwards",
+    "section": "school",
+    "date": "2026-12-29",
+    "heartbeat": true,
+    "file": "audio/school_8392.mp3",
+    "audio": "audio/school_8392.mp3",
+    "duration": "3:21",
+    "durationSecs": 202,
+    "fileSize": 1614380,
+    "tags": [
+      "School",
+      "Daily",
+      "Jonathan Edwards"
+    ]
+  },
+  {
+    "id": 8393,
+    "title": "Daily Meditation from Jeremiah Burroughs",
+    "section": "together",
+    "date": "2026-12-29",
+    "heartbeat": true,
+    "file": "audio/together_8393.mp3",
+    "audio": "audio/together_8393.mp3",
+    "duration": "3:16",
+    "durationSecs": 197,
+    "fileSize": 1576172,
+    "tags": [
+      "Together",
+      "Daily",
+      "Jeremiah Burroughs"
+    ]
+  },
+  {
+    "id": 8394,
+    "title": "Daily Meditation from Thomas Boston",
+    "section": "personal",
+    "date": "2026-12-29",
+    "heartbeat": true,
+    "file": "audio/ep8394.mp3",
+    "audio": "audio/ep8394.mp3",
+    "duration": "3:33",
+    "durationSecs": 214,
+    "fileSize": 1709036,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Thomas Boston"
+    ],
+    "topic": null
   }
 ]
