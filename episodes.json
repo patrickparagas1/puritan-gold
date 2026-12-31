@@ -43165,5 +43165,91 @@
       "Richard Sibbes"
     ],
     "topic": null
+  },
+  {
+    "id": 8400,
+    "title": "Daily Meditation from Jonathan Edwards",
+    "section": "study",
+    "date": "2026-12-31",
+    "heartbeat": true,
+    "file": "audio/ep8400.mp3",
+    "audio": "audio/ep8400.mp3",
+    "duration": "3:34",
+    "durationSecs": 215,
+    "fileSize": 1719980,
+    "tags": [
+      "Study",
+      "Daily",
+      "Jonathan Edwards"
+    ]
+  },
+  {
+    "id": 8401,
+    "title": "Daily Meditation from Thomas Boston",
+    "section": "family",
+    "date": "2026-12-31",
+    "heartbeat": true,
+    "file": "audio/family_8401.mp3",
+    "audio": "audio/family_8401.mp3",
+    "duration": "3:33",
+    "durationSecs": 214,
+    "fileSize": 1709036,
+    "tags": [
+      "Family",
+      "Daily",
+      "Thomas Boston"
+    ]
+  },
+  {
+    "id": 8402,
+    "title": "Daily Meditation from Thomas Goodwin",
+    "section": "school",
+    "date": "2026-12-31",
+    "heartbeat": true,
+    "file": "audio/school_8402.mp3",
+    "audio": "audio/school_8402.mp3",
+    "duration": "3:16",
+    "durationSecs": 196,
+    "fileSize": 1570028,
+    "tags": [
+      "School",
+      "Daily",
+      "Thomas Goodwin"
+    ]
+  },
+  {
+    "id": 8403,
+    "title": "Daily Meditation from Jonathan Edwards",
+    "section": "together",
+    "date": "2026-12-31",
+    "heartbeat": true,
+    "file": "audio/together_8403.mp3",
+    "audio": "audio/together_8403.mp3",
+    "duration": "3:33",
+    "durationSecs": 213,
+    "fileSize": 1706924,
+    "tags": [
+      "Together",
+      "Daily",
+      "Jonathan Edwards"
+    ]
+  },
+  {
+    "id": 8404,
+    "title": "Daily Meditation from Jonathan Edwards",
+    "section": "personal",
+    "date": "2026-12-31",
+    "heartbeat": true,
+    "file": "audio/ep8404.mp3",
+    "audio": "audio/ep8404.mp3",
+    "duration": "3:31",
+    "durationSecs": 212,
+    "fileSize": 1692716,
+    "tags": [
+      "Growth",
+      "Daily",
+      "Jonathan Edwards"
+    ],
+    "topic": null
   }
 ]
